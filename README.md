@@ -14,8 +14,8 @@ My approach is practical: build and test on real hardware, document what works a
 
 | Project | Focus | Maturity |
 | --- | --- | --- |
-| **JCC — Offline AI** | Bootable offline AI environment, tested in virtual machines and on selected physical devices | Tested prototype |
-| **TSC — Technical Support** | Local technical diagnostics and document-assisted workflows | Tested prototype |
+| [**JCC — Offline AI**](https://github.com/Petrpraha/BLACKWOOD-JCC) | Bootable offline AI environment, tested in virtual machines and on selected physical devices | Tested prototype |
+| [**TSC — Technical Support**](https://github.com/Petrpraha/BLACKWOOD-TSC) | Local technical diagnostics and document-assisted workflows | Tested prototype |
 | **Knowledge Factory** | Technical data processing and independent evaluation of training candidates | Experimental; training candidates not approved |
 | **MCP / RAG / NOMAD** | Local document search and systems integration | Operational in private lab |
 | **Terminal Bridge** | Explicit human approval for predefined remote diagnostics | Operational in private lab |
